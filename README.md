@@ -1,34 +1,37 @@
-# Projetos Arduino — Tinkercad Circuits
+# Projetos Arduino — Tinkercad
 
-Projetos velhos e simples, de quando eu estava começando no SENAI, no curso Técnico em Desenvolvimento de Sistemas. Foram feitos no Tinkercad Circuits, com Arduino Uno R3, durante as aulas de Fundamentos de Eletroeletrônica Aplicada e IoT.
+Projetos velhos e simples, de quando eu estava começando no SENAI, no Técnico em Desenvolvimento de Sistemas. Fiz no Tinkercad Circuits, com Arduino Uno R3 e código em C++.
 
-Não são projetos novos — estou organizando aqui no GitHub para registrar o que aprendi no começo, com o código original da época, sem reescrever.
+Não são projetos novos nem complexos. Só estou organizando aqui pra registrar o que aprendi no começo, com o código original da época.
 
-## Projetos
+## relogio
 
-### 1. relogio
-Relógio minutos:segundos em 4 displays de 7 segmentos multiplexados.
-- Hardware: Arduino Uno R3, 2 protoboards, 4 displays de 7 segmentos, 4 transistores NPN, 11 resistores
-- Código: `relogio/relogio.ino`
-- Como funciona: tabela de segmentos de 0 a 9, multiplexação dos 4 dígitos com `delay(10)` entre eles e contagem com `millis()`.
+Relógio em minutos e segundos, com 4 displays de 7 segmentos.
 
-### 2. semaforo-led
-Semáforo com 3 LEDs, em ciclo.
-- Hardware: Arduino Uno R3, protoboard, LED verde, LED amarelo, LED vermelho, 3 resistores
-- Código: `semaforo-led/semaforo-led.ino`
-- Como funciona: cada LED fica aceso por 3 segundos, na ordem verde → amarelo → vermelho, em loop.
+Usei Arduino Uno R3, 2 protoboards, 4 displays, 4 transistores e 11 resistores. O código usa uma tabela de segmentos de 0 a 9 e vai trocando os dígitos rapidinho pra parecer que todos estão acesos ao mesmo tempo. A contagem usa millis() e atualiza a cada 1 segundo.
 
-### 3. aula-arduino
-Exercício de PWM variando o brilho de um LED.
-- Hardware: Arduino Uno R3, LED vermelho, 1 resistor
-- Código: `aula-arduino/aula-arduino.ino`
-- Como funciona: `analogWrite` no pino 5 com valores 102, 153 e 204, 1 segundo cada, em loop.
+Código: `relogio/relogio.ino`
+
+## semaforo-led
+
+Semáforo com 3 LEDs.
+
+Usei Arduino Uno R3, protoboard, LED verde, amarelo e vermelho, e 3 resistores. Cada LED fica aceso 3 segundos, na ordem verde, amarelo e vermelho, e depois repete.
+
+Código: `semaforo-led/semaforo-led.ino`
+
+## aula-arduino
+
+Exercício de PWM, variando o brilho de um LED.
+
+Usei Arduino Uno R3, um LED vermelho e 1 resistor. O código usa analogWrite no pino 5 com 102, 153 e 204, 1 segundo cada.
+
+Código: `aula-arduino/aula-arduino.ino`
 
 ## Como rodar
-1. Abra o Tinkercad Circuits e recrie o circuito com os componentes listados acima, ou
-2. Abra o arquivo `.ino` no Arduino IDE, conecte um Arduino Uno e faça o upload.
+
+Dá pra abrir no Tinkercad Circuits e montar o circuito com os componentes de cada projeto, ou abrir o .ino no Arduino IDE e mandar pro Arduino Uno.
 
 ## Tecnologias
-- Linguagem: C++ (Arduino, baseado em C/C++)
-- Tinkercad Circuits
-- Eletrônica básica: protoboard, resistores, transistores, displays de 7 segmentos
+
+C++ (Arduino), Arduino Uno R3, Tinkercad Circuits
